@@ -222,8 +222,23 @@
     nextPhoto();
     setInterval(nextPhoto, (C.photoSeconds || 30) * 1000);
     /* any remote button (OK, Back, ...) closes the message */
-    document.onkeydown = function () { hideOverlay(); };
+    document.onkeydown = function (e) {
+      var code = (e || window.event).keyCode;
+      /* Return button (10009) closes the installed TV app, only when no message is open */
+      if (code === 10009 && $("overlay").className === "" && window.tizen) {
+        try { tizen.application.getCurrentApplication().exit(); } catch (x) {}
+        return;
+      }
+      hideOverlay();
+    };
     $("overlay").onclick = hideOverlay;
+    /* installed TV app only: keep the screensaver off (does nothing in a browser) */
+    try {
+      if (window.webapis && webapis.appcommon) {
+        webapis.appcommon.setScreenSaver(
+          webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF);
+      }
+    } catch (x) { /* not available: ignore */ }
   }
 
   window.onerror = function (msg) { showError("Fout: " + msg); };
