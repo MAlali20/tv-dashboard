@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- two photo layers: one fades in while the other fades out -->
+<div id="bg1" class="bg"></div>
+<div id="bg2" class="bg"></div>
+<div id="shade"></div>
+
+<div id="place"></div>
+
+<div id="center">
+  <div id="clock">--:--</div>
+  <div id="date"></div>
+  <div id="hijri"></div>
+</div>
+
+<div id="next"></div>
+<div id="prayers"></div>
+
+<!-- big message for alarms and prayer notices -->
+<div id="overlay"><div id="overlayBox"><div id="overlayText"></div><div id="overlayHint">Druk op OK om te sluiten</div></div></div>
+
+<div id="error"></div>
+
+<script>
+/* small fixes so the prayer library works on old TV browsers */
+if (!Math.trunc) { Math.trunc = function (x) { return x < 0 ? Math.ceil(x) : Math.floor(x); }; }
+if (!Math.sign) { Math.sign = function (x) { x = +x; return x > 0 ? 1 : (x < 0 ? -1 : x); }; }
+</script>
+<script src="config.js"></script>
+<script src="lib/adhan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

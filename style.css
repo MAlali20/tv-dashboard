@@ -1,0 +1,88 @@
+/* Simple CSS for old TV browsers: no flexbox/grid needed.
+   Sizes use vw (percent of screen width) so it fits any TV resolution;
+   the px line before each is a fallback for very old browsers. */
+
+html, body {
+  margin: 0; padding: 0; width: 100%; height: 100%;
+  overflow: hidden; background: #000; color: #fff;
+  font-family: "Samsung Sans", "Segoe UI", Arial, Helvetica, sans-serif;
+  cursor: none;
+}
+
+.bg {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background-color: #000; background-position: center center;
+  background-repeat: no-repeat;
+  -webkit-background-size: cover; background-size: cover;
+  opacity: 0;
+  -webkit-transition: opacity 2.5s ease-in-out; transition: opacity 2.5s ease-in-out;
+}
+.bg.show { opacity: 1; }
+
+#shade {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background: #000; opacity: 0.55;
+}
+
+#place {
+  position: absolute; top: 3%; right: 3%;
+  font-size: 22px; font-size: 1.5vw; color: #ddd;
+  text-shadow: 0 2px 6px #000;
+}
+
+#center {
+  position: absolute; top: 10%; left: 0; width: 100%; text-align: center;
+  text-shadow: 0 4px 16px #000;
+}
+#clock {
+  font-size: 260px; font-size: 16vw; font-weight: bold; line-height: 1;
+  letter-spacing: 0.02em;
+}
+#date {
+  font-size: 54px; font-size: 3.4vw; margin-top: 1.5vw;
+}
+#hijri {
+  font-size: 40px; font-size: 2.6vw; margin-top: 0.6vw; color: #f3d27a;
+}
+
+#next {
+  position: absolute; left: 0; width: 100%; bottom: 20%;
+  text-align: center; font-size: 46px; font-size: 3vw; font-weight: bold;
+  color: #f3d27a; text-shadow: 0 3px 10px #000;
+}
+
+#prayers {
+  position: absolute; left: 2%; right: 2%; bottom: 4%;
+  height: 15%;
+}
+.p {
+  float: left; width: 15.66%; margin: 0 0.5%; height: 100%;
+  background: rgba(0, 0, 0, 0.55); border-radius: 12px;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  text-align: center; box-sizing: border-box; -webkit-box-sizing: border-box;
+}
+.p .n { font-size: 30px; font-size: 2vw; line-height: 1.2; margin-top: 6px; margin-top: 0.6vw; color: #ddd; }
+.p .t { font-size: 54px; font-size: 3.6vw; line-height: 1.1; font-weight: bold; }
+.p.past { opacity: 0.55; }
+.p.now { background: #f3d27a; border-color: #fff; color: #000; }
+.p.now .n { color: #000; }
+
+#overlay {
+  display: none; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+}
+#overlay.on { display: block; }
+#overlayBox {
+  position: absolute; top: 30%; left: 10%; width: 80%;
+  background: #f3d27a; color: #000; border-radius: 24px;
+  text-align: center; padding: 3vw 0;
+}
+#overlayText { font-size: 90px; font-size: 6vw; font-weight: bold; padding: 0 3vw; }
+#overlayHint { font-size: 24px; font-size: 1.6vw; margin-top: 1.5vw; }
+#overlay.soft #overlayBox { background: #0f3b2e; color: #fff; border: 4px solid #f3d27a; }
+#overlay.soft #overlayText { font-size: 70px; font-size: 4.5vw; }
+
+#error {
+  display: none; position: absolute; top: 2%; left: 2%;
+  background: #a00; color: #fff; padding: 1vw; font-size: 24px; font-size: 1.5vw;
+}

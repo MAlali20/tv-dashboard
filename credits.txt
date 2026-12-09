@@ -1,0 +1,85 @@
+TV DASHBOARD - CREDITS AND LICENSES
+===================================
+
+PHOTOS (folder: photos/)
+------------------------
+All photos come from Wikimedia Commons and have a free license.
+Changes made: every photo was cropped to 16:9, resized (1920x1080,
+or 1600x900 for 01 and 08) and recompressed as JPEG.
+The dashboard also darkens the photos on screen.
+For the CC BY-SA photos (01, 07, 08, 10), these modified versions
+are shared under the same license (CC BY-SA, same version).
+
+01.jpg
+  Title:   Kaaba, Masjid Al-Haram, Mecca, Saudi Arabia - panoramio.jpg
+  Author:  GusJuned
+  License: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Kaaba,_Masjid_Al-Haram,_Mecca,_Saudi_Arabia_-_panoramio.jpg
+
+02.jpg
+  Title:   Masjid al-Haram, Tawaf 20092012 1130PM (8008466944).jpg
+  Author:  Basheer Olakara
+  License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Masjid_al-Haram,_Tawaf_20092012_1130PM_(8008466944).jpg
+
+03.jpg
+  Title:   Masjid al-Haram 2022.jpg
+  Author:  مريم محمد الغلبان
+  License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  Source:  https://commons.wikimedia.org/wiki/File:Masjid_al-Haram_2022.jpg
+
+04.jpg
+  Title:   Night view of Khana Kaba, Makkah Mukarma - panoramio.jpg
+  Author:  Najamuddin Shahwani
+  License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  Source:  https://commons.wikimedia.org/wiki/File:Night_view_of_Khana_Kaba,_Makkah_Mukarma_-_panoramio.jpg
+
+05.jpg
+  Title:   Kaaba, Never still.jpg
+  Author:  omar_chatriwala
+  License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Kaaba,_Never_still.jpg
+
+06.jpg
+  Title:   Environs of the Grand Mosque of Makkah, Saudi Arabia, at night (2) (52501898195).jpg
+  Author:  Richard Mortel from Riyadh, Saudi Arabia
+  License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  Source:  https://commons.wikimedia.org/wiki/File:Environs_of_the_Grand_Mosque_of_Makkah,_Saudi_Arabia,_at_night_(2)_(52501898195).jpg
+
+07.jpg
+  Title:   Great Mosque of Mecca.jpg
+  Author:  saudipics
+  License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Mecca.jpg
+
+08.jpg
+  Title:   The Kaaba during Hajj - edited.jpg
+  Author:  Adli Wahid Minor modifications made by Basile Morin, from the original version.
+  License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source:  https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj_-_edited.jpg
+
+09.jpg
+  Title:   Mosquée Masjid el Haram à la Mecque.jpg
+  Author:  Tab59
+  License: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_Masjid_el_Haram_%C3%A0_la_Mecque.jpg
+
+10.jpg
+  Title:   Ka'bah Mekkah.jpg
+  Author:  Ilham Kurniawan Gumilang
+  License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  Source:  https://commons.wikimedia.org/wiki/File:Ka%27bah_Mekkah.jpg
+
+CODE
+----
+lib/adhan.js - adhan-js 4.4.3 (prayer-time calculation)
+  Copyright (c) 2016 Batoul Apps. MIT License, full text in lib/adhan-LICENSE.txt
+  Source: https://github.com/batoulapps/adhan-js
+
+SOUND
+-----
+sounds/chime.wav - generated for this project (a simple synthesised tone),
+  no third-party rights.
+
+The rest of the code (index.html, style.css, app.js, config.js) was written
+for this project.
