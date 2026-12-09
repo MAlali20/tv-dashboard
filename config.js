@@ -11,9 +11,9 @@ var CONFIG = {
      Find your city's coordinates: open Google Maps, right-click your city,
      the first line shows e.g. "52.37, 4.90" = latitude, longitude.
      The values below are Amsterdam, just as an example.                  */
-  cityName:  "[CITY], Nederland",
-  latitude:  52.37,
-  longitude: 4.90,
+  cityName:  "Uden, Nederland",
+  latitude:  51.66,
+  longitude: 5.62,
 
   /* ---------- PRAYER TIME CALCULATION -----------------------------------
      method: "MuslimWorldLeague" (default), "Egyptian", "Karachi",
